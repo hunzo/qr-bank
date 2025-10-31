@@ -1,7 +1,3 @@
-แน่นอนครับ\! นี่คือไฟล์ **`README.md`** ที่สมบูรณ์สำหรับโปรเจกต์ **FastAPI Slip QR Code Scanner and Decoder** ของคุณ โดยรวมวิธีการติดตั้ง Docker และการใช้งาน API ที่คุณสร้างไว้ทั้งหมดครับ
-
----
-
 # 📄 QR Code Scanner & TLV Decoder (FastAPI)
 
 ## 🌟 ภาพรวม (Overview)
